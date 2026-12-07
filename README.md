@@ -78,14 +78,6 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>☀️ <a href="https://github.com/Dorabighead/morning-brief-agent">morning-brief-agent</a></h4>
-      <p>
-        <img src="https://img.shields.io/badge/Windows_Self--Hosted-2563EB?style=flat-square" alt="Self-Hosted" />
-        <img src="https://img.shields.io/badge/Feishu_%26_Calendar-10B981?style=flat-square" alt="Feishu" />
-      </p>
-      <p>连接飞书、日程日历与待办事项的 Windows 自托管晨报与个人调度智能助手。</p>
-    </td>
-    <td width="50%" valign="top">
       <h4>🧠 <a href="https://github.com/Dorabighead/user-interest-prediction">user-interest-prediction</a></h4>
       <p>
         <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square" alt="PyTorch" />
@@ -93,18 +85,18 @@
       </p>
       <p>基于 2 层 LSTM 与 Self-Attention 机制的用户时序兴趣演化预测与个性化推荐全栈系统。</p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
 <details>
-  <summary><b>📂 展开查看全部其余 12 个公开项目（AI / 工具小程序 &amp; 全栈业务系统实践）</b></summary>
+  <summary><b>📂 展开查看全部其余 11 个公开项目（AI / 工具小程序 &amp; 全栈业务系统实践）</b></summary>
   <br/>
 
-  **🔬 AI、工具与行业应用（4）**
+  **🔬 AI、工具与行业应用（3）**
 
   | 项目 | 领域标签 | 简介 |
   | :--- | :---: | :--- |
-  | [**tech-radar-agent**](https://github.com/dora-exploreLab/tech-radar-agent) | `AI Agent` | 自动追踪前沿技术资讯、多源聚合过滤并生成结构化技术雷达简报的智能体系统 |
   | [**tech-financial-intelligence-daily**](https://github.com/Dorabighead/tech-financial-intelligence-daily) | `Data Pipeline` | 每日自动抓取、提纯并汇总全球技术动态与金融市场的情报流 |
   | [**pdf-to-word-ocr**](https://github.com/Dorabighead/pdf-to-word-ocr) | `OCR / Python` | 自动识别日文 PDF 扫描件并排版导出 Word 文档 |
   | [**job-listings-search**](https://github.com/Dorabighead/job-listings-search) | `Crawler / Tool` | 招聘信息自动化采集、多维筛选、收藏与导出工具 |

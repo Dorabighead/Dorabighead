@@ -42,6 +42,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/Dorabighead/mnemos">mnemos</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-Monorepo-3178C6?style=flat-square" alt="TypeScript Monorepo" />
+        <img src="https://img.shields.io/badge/MCP_%26_WebGL-8B5CF6?style=flat-square" alt="MCP & WebGL" />
+        <img src="https://img.shields.io/badge/MemRL_%2F_MemRSI-10B981?style=flat-square" alt="MemRL / MemRSI" />
+      </p>
+      <p>本地优先、跨工具通用的 AI 长期记忆与自进化知识图谱底座：单进程 MCP、SQLite FTS5+RRF 混合检索、MemRL/MemRSI 回归门控，以及 Sigma.js WebGL 60fps 交互图谱工作台。</p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🧩 <a href="https://github.com/Dorabighead/dora-skillhub">dora-skillhub</a></h4>
       <p>
         <img src="https://img.shields.io/badge/Agent_Skills-8B5CF6?style=flat-square" alt="Agent Skills" />
@@ -49,6 +58,8 @@
       </p>
       <p>沉淀软件开发规范与通用学习方法的标准化 Agent Skills 与自动化工作流合集。</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>🗺️ <a href="https://github.com/Dorabighead/pipeline-visualization-system">pipeline-visualization-system</a></h4>
       <p>
@@ -57,8 +68,6 @@
       </p>
       <p>基于二维 K-D 树空间划分索引与端侧回溯剪枝几何命中算法，实现大规模地下管网亚毫秒级检索（<code>O(log N + k)</code>）与拓扑可视化。</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🎨 <a href="https://github.com/Dorabighead/selab-ui">selab-ui</a></h4>
       <p>
@@ -67,6 +76,8 @@
       </p>
       <p>主导开发的 Vue 3 与 TypeScript 现代化前端组件库，注重类型完备与工程规范。</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>📚 <a href="https://github.com/dora-exploreLab/obsidian-tech-vault">obsidian-tech-vault</a></h4>
       <p>
@@ -75,8 +86,6 @@
       </p>
       <p>面向工程师的 Obsidian 第二大脑与技术知识库标准架构模板，支持项目与方案闭环留痕。</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4>🧠 <a href="https://github.com/Dorabighead/user-interest-prediction">user-interest-prediction</a></h4>
       <p>
@@ -85,7 +94,6 @@
       </p>
       <p>基于 2 层 LSTM 与 Self-Attention 机制的用户时序兴趣演化预测与个性化推荐全栈系统。</p>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
